@@ -57,7 +57,11 @@ const logout = () => {
             CountBookAPI
           </router-link>
         </li>
-
+        <li class="nav-item">
+          <router-link to="/WeatherCheck" class="nav-link" active-class="active">
+            Get Weather
+          </router-link>
+        </li>
       </ul>
 
       <!-- 右侧：登录 / 登出 -->
